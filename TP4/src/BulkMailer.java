@@ -2,7 +2,7 @@ import java.util.List;
 import java.io.IOException;
 
 public class BulkMailer {
-    private final String filePath = "../test/recipients.txt";
+    private final String filePath = "recipients.txt";
     private final String smtpServer = "localhost";
     private final int smtpPort = 25;
     private final String senderEmail = "sender@example.com";

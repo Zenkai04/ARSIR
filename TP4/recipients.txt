@@ -1,0 +1,4 @@
+# Liste TP (Nom;email)
+Cesar;cesar@localhost
+Asterix;asterix@localhost
+Ayoub;ayoub@localhost
